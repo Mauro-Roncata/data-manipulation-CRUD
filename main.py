@@ -6,7 +6,7 @@ def main():
         print("1. Listar Usuários")
         print("2. Adicionar Usuário")
         print("3. Editar Usuário")
-        print("4. Deletar Usuário(em construção)")
+        print("4. Deletar Usuário")
         print("0. Sair")
         
         choice = input("Escolha uma opção: ")
@@ -20,6 +20,9 @@ def main():
         elif choice == '3':
             from operations.update import edit_user
             edit_user()
+        elif choice == '4':
+            from operations.delete import delete_user
+            delete_user()
         elif choice == '0':
             print("Saindo...")
             break

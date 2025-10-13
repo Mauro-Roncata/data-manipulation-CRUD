@@ -29,4 +29,3 @@ def delete_user():
             print(f"\nUsuário com o CPF '{cpf_alvo}' não encontrado.")
     except FileNotFoundError:
         print("Arquivo não encontrado.")
-        
