@@ -1,8 +1,5 @@
 # Sistema de Gerenciamento de Usuários (CRUD em Python)
 
-![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-
 ## 📝 Descrição
 
 Este projeto é um sistema simples de **CRUD (Create, Read, Update, Delete)** desenvolvido em Python para gerenciar registros de usuários. Todas as informações são armazenadas e manipuladas em um arquivo de texto no formato **CSV**.
