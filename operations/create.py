@@ -27,3 +27,4 @@ def add_user():
     with open(CSV_FILE, mode='a', newline='', encoding='utf-8') as file:
         writer = csv.writer(file)
         writer.writerow(new_line)
+    print(f"Usuário {name} adicionado com sucesso!")
