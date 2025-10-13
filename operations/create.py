@@ -2,6 +2,8 @@ import csv
 
 CSV_FILE = 'datacsv/dados.csv'
 
+#Calcula o próximo ID disponível. Lê o arquivo, pega o ID do último usuário e retorna esse número + 1. Isso garante que os IDs sejam únicos e sequenciais.
+
 def get_next_id():
     try:
         with open(CSV_FILE, mode='r', newline='', encoding='utf-8') as file:
@@ -20,10 +22,12 @@ def add_user():
     cpf = input("CPF: ")
     email = input("Email: ")
 
+# Obtém o próximo ID disponível
     user_id = get_next_id()
 
     new_line = [user_id, name, cpf, email]
 
+    # Adiciona o novo usuário ao arquivo CSV
     with open(CSV_FILE, mode='a', newline='', encoding='utf-8') as file:
         writer = csv.writer(file)
         writer.writerow(new_line)

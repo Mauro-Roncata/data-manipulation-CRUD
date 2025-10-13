@@ -1,5 +1,7 @@
 import csv
 
+#  Função principal que executa o menu interativo do programa.
+#  Fica em um loop contínuo até que o usuário escolha a opção de sair.
 def main():
     while True:
         print("\n--- Menu ---")
