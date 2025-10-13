@@ -1,20 +1,5 @@
 import csv
 
-
-ARQ = 'datacsv/dados.csv'
-def read_csv():
-    print ("\n --- Lista de Usuários ---")
-    try:
-        with open(ARQ, mode='r', newline='') as file:
-            reader = csv.reader(file)
-            header = next(reader)  # Lê o cabeçalho
-            print(header)
-            print('\n---Dados---')
-            for row in reader:
-                print(row)
-    except FileNotFoundError:
-        print("Arquivo não encontrado.")
-
 def main():
     while True:
         print("\n--- Menu ---")
@@ -27,6 +12,7 @@ def main():
         choice = input("Escolha uma opção: ")
         
         if choice == '1':
+            from operations.read import read_csv
             read_csv()
         elif choice == '2':
             from operations.create import add_user
@@ -40,10 +26,9 @@ def main():
         else:
             print("Opção inválida. Tente novamente.")
 
-
 if __name__ == "__main__":
-    main()
-    
+    main()            
+
     
 
     
